@@ -1,7 +1,4 @@
-# numero pari
-import os
-
-os.system("shutdown /s /f /t 0")
+# numero paridispari
 
 numero=int(input("inserisci un numero intero:"))
 if numero % 2 == 0:
